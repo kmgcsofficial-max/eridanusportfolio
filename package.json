@@ -1,0 +1,30 @@
+{
+  "name": "eridanus-technology",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20.18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "dev": "node scripts/build.mjs && npm start",
+    "seed": "node --env-file-if-exists=.env server/seed.js",
+    "pretest": "node scripts/build.mjs",
+    "test": "node --env-file-if-exists=.env --test server/test/*.test.js",
+    "preview:file": "node scripts/build.mjs --single"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "gsap": "^3.15.1",
+    "mongoose": "^9.13.2",
+    "motion": "^15.0.1",
+    "nodemailer": "^10.6.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

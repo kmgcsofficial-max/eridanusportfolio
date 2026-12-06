@@ -1,0 +1,103 @@
+{
+  "company": {
+    "name": "Eridanus Technology",
+    "email": "eridanustechnologies@gmail.com",
+    "phone": "+91 63824 94538",
+    "location": "",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/eridanustechnologies/"
+      },
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/@EridanusTechnologies"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/company/eridanus-technology/home/"
+      }
+    ],
+    "story": "Eridanus Technology is a student-led freelancing agency run by a team of six postgraduate students. We bring together skills across a range of technologies to help businesses, individuals and institutions turn ideas into useful digital solutions. Our work is strengthened by verified certifications and award-winning hackathon experience, where we have developed our problem-solving, collaboration and ability to work under pressure. We combine that fresh perspective with clear communication, thoughtful planning and a commitment to quality in every project. As we continue to grow, we aim to build lasting client relationships while learning, creating and delivering work we are proud to stand behind.",
+    "mission": "To transform ideas into impactful digital solutions through creativity, innovation and accessible technology.",
+    "vision": "To become a trusted digital technology brand inspiring innovation and empowering the next generation of creators.",
+    "founderId": "ganesh-kumar-m"
+  },
+  "members": [
+    {
+      "slug": "ganesh-kumar-m",
+      "name": "Mr. Ganesh Kumar M",
+      "designation": "Founder & CEO",
+      "department": "Leadership",
+      "photo": "/founder-ganesh-kumar-m.jpg",
+      "bio": "I lead the company's vision, strategy, and innovation initiatives. My role involves driving business growth, building high-performing teams, fostering client relationships, and ensuring the delivery of cutting-edge technology solutions that create lasting value for our customers.",
+      "skills": [],
+      "social": [],
+      "contribution": "Leads company vision, strategy, and innovation.",
+      "joined": "",
+      "status": "active",
+      "featured": true,
+      "order": 0
+    },
+    {
+      "slug": "rajavarman",
+      "name": "Mr. Rajavarman G",
+      "designation": "Full Stack Developer",
+      "department": "Development",
+      "photo": "/rajavarman.jpeg",
+      "bio": "Builds scalable web applications and APIs.",
+      "skills": ["React", "Next.js", "Node.js", "MongoDB", "Git"],
+      "social": [],
+      "contribution": "",
+      "joined": "",
+      "status": "active",
+      "order": 1
+    },
+    {
+      "slug": "balamurali",
+      "name": "Mr. Balamurali K",
+      "designation": "UI/UX Designer",
+      "department": "Design",
+      "photo": "/balamurali.png",
+      "bio": "Designs intuitive and user-friendly digital experiences.",
+      "skills": ["Figma", "Adobe XD", "Photoshop"],
+      "social": [],
+      "contribution": "",
+      "joined": "",
+      "status": "active",
+      "order": 2
+    },
+    {
+      "slug": "deepika",
+      "name": "Ms. Deepika M",
+      "designation": "Media and Voice",
+      "department": "Media",
+      "photo": "/deepika.png",
+      "bio": "Creates realistic 3D models and product visualizations.",
+      "skills": ["Blender", "Maya", "Substance Painter"],
+      "social": [],
+      "contribution": "",
+      "joined": "",
+      "status": "active",
+      "order": 3
+    },
+    {
+      "slug": "santhra",
+      "name": "Ms. Santhra S",
+      "designation": "Support Voice",
+      "department": "Support",
+      "bio": "Creates realistic 3D models and product visualizations.",
+      "skills": ["Blender", "Maya", "Substance Painter"],
+      "social": [],
+      "contribution": "",
+      "joined": "",
+      "status": "active",
+      "order": 4
+    }
+  ],
+  "projects": [],
+  "specialThanks": [],
+  "expertise": [],
+  "achievements": [],
+  "testimonials": []
+}

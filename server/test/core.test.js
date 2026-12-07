@@ -26,6 +26,14 @@ test('credits dedupe and link projects', () => {
   const c = buildCredits(m, p);
   assert.equal(c.length, 2); assert.equal(c[0].projects.length, 1); assert.equal(activeTeam(m).length, 2);
 });
+test('active team follows configured order', () => {
+  const members = [
+    { slug:'later', order:3 },
+    { slug:'inactive', order:1, status:'inactive' },
+    { slug:'earlier', order:2 }
+  ];
+  assert.deepEqual(activeTeam(members).map(member => member.slug), ['earlier', 'later']);
+});
 test('head rendering and 404', () => {
   const t = '<head><!--head--><title>x</title><!--/head--></head>';
   assert.equal(renderHead(t, {}, '/about', 'https://x.test').status, 200);

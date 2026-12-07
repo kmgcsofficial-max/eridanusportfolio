@@ -1,7 +1,6 @@
-import { useState } from 'react';
 import { services, approach, faqs } from '../../shared/services.js';
 import { Link } from './router.jsx';
-import { Reveal, Icon, Avatar, Tags, Arrow } from './ui.jsx';
+import { Reveal, Icon, Avatar, Tags } from './ui.jsx';
 
 export const ServiceGrid = () => <div className="grid">{services.map((s, i) => (
   <Reveal key={s.slug} delay={(i % 3) * 80}><Link className="card service" to={`/services/${s.slug}`}>
@@ -19,56 +18,30 @@ export const ProjectGrid = ({ list }) => <div className="grid projects">{list.ma
     <p className="label">{p.category}</p><h3>{p.name}</h3><p>{p.description}</p><Tags list={p.technologies} />
   </Link></Reveal>))}</div>;
 
-export const MemberGrid = ({ list }) => <div className="grid members">{list.map((m, i) => (
-  <Reveal key={m.slug} delay={(i % 4) * 70}><article className="card member">
-    <Avatar m={m} /><h3>{m.name}</h3><p className="role">{[m.designation, m.department].filter(Boolean).join(' · ')}</p><p>{m.bio}</p><Tags list={m.skills} />
-    <Arrow to={`/team/${m.slug}`}>View profile<span className="sr"> of {m.name}</span></Arrow>
-  </article></Reveal>))}</div>;
-
-export const TeamMemberCards = ({ list }) => <div className="grid team-members">{list.map((m, i) => (
+const TeamCards = ({ list }) => <div className="grid team-members">{list.map((m, i) => (
   <TeamMemberCard key={m.slug} member={m} delay={(i % 4) * 70} />
 ))}</div>;
 
+export const MemberGrid = TeamCards;
+export const TeamMemberCards = TeamCards;
+
 function TeamMemberCard({ member: m, delay }) {
-  const [hovered, setHovered] = useState(false);
-  const [toggleHovered, setToggleHovered] = useState(false);
-  const [manualFlip, setManualFlip] = useState(null);
-  const flipped = manualFlip === null ? hovered && !toggleHovered : manualFlip;
-  return <Reveal
-    delay={delay}
-    className={`team-card${flipped ? ' is-flipped' : ''}`}
-    onPointerEnter={event => { if (event.pointerType === 'mouse' && manualFlip === null) setHovered(true); }}
-    onPointerLeave={event => {
-      if (event.pointerType === 'mouse') {
-        setHovered(false);
-        setToggleHovered(false);
-        setManualFlip(null);
-      }
-    }}
-  >
-    <div className="team-card-inner">
-      <div className="team-card-face team-card-front">
-        <Avatar m={m} />
+  return <Reveal as="article" delay={delay} className="team-card">
+    <div className="team-card-photo"><Avatar m={m} /></div>
+    <div className="team-card-content">
+      <div className="team-card-heading">
         <h3>{m.name}</h3>
-        <p>{m.bio}</p>
+        <span className="team-card-status" aria-label="Active team member" />
       </div>
-      <div className="team-card-face team-card-back">
-        <Avatar m={m} />
-        <h3>{m.name}</h3>
-        <p className="role">{m.designation}</p>
-        <p className="team-card-caption">Tech stack &amp; tools</p>
-        <Tags list={m.skills} />
+      <p className="team-card-role">{m.designation}</p>
+      <p className="team-card-bio">{m.bio}</p>
+      <div className="team-card-footer">
+        <span className="team-card-department">{m.department || 'Team'}</span>
+        <Link className="team-card-link" to={`/team/${m.slug}`}>
+          View profile <span aria-hidden="true">+</span>
+        </Link>
       </div>
     </div>
-    <button
-      className="team-card-toggle"
-      type="button"
-      aria-pressed={flipped}
-      aria-label={`${flipped ? 'Show introduction' : 'Show role and tech stack'} for ${m.name}`}
-      onClick={() => setManualFlip(!flipped)}
-      onPointerEnter={event => { if (event.pointerType === 'mouse') setToggleHovered(true); }}
-      onPointerLeave={event => { if (event.pointerType === 'mouse') setToggleHovered(false); }}
-    >{flipped ? 'Back to introduction' : 'Role & tech stack'}</button>
   </Reveal>;
 }
 

@@ -43,12 +43,12 @@
       "slug": "rajavarman",
       "name": "Mr. Rajavarman G",
       "designation": "Full Stack Developer",
-      "department": "Development",
+      "department": "Manager",
       "photo": "/rajavarman.jpeg",
       "bio": "Builds scalable web applications and APIs.",
       "skills": ["React", "Next.js", "Node.js", "MongoDB", "Git"],
       "social": [],
-      "contribution": "",
+      "contribution": "I manage team and develop Backend",
       "joined": "",
       "status": "active",
       "order": 1
@@ -62,10 +62,10 @@
       "bio": "Designs intuitive and user-friendly digital experiences.",
       "skills": ["Figma", "Adobe XD", "Photoshop"],
       "social": [],
-      "contribution": "",
+      "contribution": "I here in Testing and SEO Team",
       "joined": "",
       "status": "active",
-      "order": 2
+      "order": 3
     },
     {
       "slug": "deepika",
@@ -73,13 +73,13 @@
       "designation": "Media and Voice",
       "department": "Media",
       "photo": "/deepika.png",
-      "bio": "Creates realistic 3D models and product visualizations.",
+      "bio": "Being Voice Over and media departnment.",
       "skills": ["Blender", "Maya", "Substance Painter"],
       "social": [],
-      "contribution": "",
+      "contribution": "Im the voice(s) and media of the agency",
       "joined": "",
       "status": "active",
-      "order": 3
+      "order": 4
     },
     {
       "slug": "santhra",
@@ -89,10 +89,23 @@
       "bio": "Creates realistic 3D models and product visualizations.",
       "skills": ["Blender", "Maya", "Substance Painter"],
       "social": [],
-      "contribution": "",
+      "contribution": "Being support voice",
       "joined": "",
       "status": "active",
-      "order": 4
+      "order": 5
+    },
+    {
+      "slug": "karkuzhali-k",
+      "name": "Ms. Karkuzhali K",
+      "designation": "Voice & Media",
+      "department": "Media",
+      "bio": "Provides voice-overs for the agency's videos.",
+      "skills": [],
+      "social": [],
+      "contribution": "Records voice-overs for agency videos.",
+      "joined": "",
+      "status": "active",
+      "order": 2
     }
   ],
   "projects": [],

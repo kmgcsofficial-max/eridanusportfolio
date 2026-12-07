@@ -10,4 +10,8 @@ export function buildCredits(members = [], projects = []) {
     }
   return [...people.values()];
 }
-export const activeTeam = members => (members || []).filter(m => (m.status || 'active') === 'active');
+export const activeTeam = members => (members || [])
+  .map((member, index) => ({ member, index }))
+  .filter(({ member }) => (member.status || 'active') === 'active')
+  .sort((a, b) => (a.member.order ?? a.index) - (b.member.order ?? b.index) || a.index - b.index)
+  .map(({ member }) => member);

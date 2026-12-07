@@ -38,7 +38,7 @@ test('website pages and bundled content remain available', async () => {
     fetch(`${origin}/app.css`),
     fetch(`${origin}/rajavarman.jpeg`),
     fetch(`${origin}/balamurali.png`),
-    fetch(`${origin}/deepika.png`)
+    fetch(`${origin}/deepika.jpg`)
   ]);
   assert.equal(home.status, 200);
   assert.equal(content.status, 200);
@@ -53,7 +53,7 @@ test('website pages and bundled content remain available', async () => {
   assert.equal(data.company.vision, 'To become a trusted digital technology brand inspiring innovation and empowering the next generation of creators.');
   assert.equal(data.members.find(member => member.slug === 'rajavarman')?.photo, '/rajavarman.jpeg');
   assert.equal(data.members.find(member => member.slug === 'balamurali')?.photo, '/balamurali.png');
-  assert.equal(data.members.find(member => member.slug === 'deepika')?.photo, '/deepika.png');
+  assert.equal(data.members.find(member => member.slug === 'deepika')?.photo, '/deepika.jpg');
   assert.equal(home.headers.get('cache-control'), 'no-store');
   assert.equal(content.headers.get('cache-control'), 'no-store');
   assert.equal(script.headers.get('cache-control'), 'no-cache, must-revalidate');

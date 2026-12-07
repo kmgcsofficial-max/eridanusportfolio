@@ -46,8 +46,9 @@ test('website pages and bundled content remain available', async () => {
   assert.equal(balamuraliPortrait.status, 200);
   assert.equal(deepikaPortrait.status, 200);
   const data = await content.json();
+  assert.equal(data.members.length, 5);
   assert.equal(data.company.phone, '+91 63824 94538');
-  assert.match(data.company.story, /six postgraduate students/);
+  assert.match(data.company.story, /five postgraduate students/);
   assert.equal(data.company.mission, 'To transform ideas into impactful digital solutions through creativity, innovation and accessible technology.');
   assert.equal(data.company.vision, 'To become a trusted digital technology brand inspiring innovation and empowering the next generation of creators.');
   assert.equal(data.members.find(member => member.slug === 'rajavarman')?.photo, '/rajavarman.jpeg');

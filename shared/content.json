@@ -18,7 +18,7 @@
         "url": "https://www.linkedin.com/company/eridanus-technology/home/"
       }
     ],
-    "story": "Eridanus Technology is a student-led freelancing agency run by a team of six postgraduate students. We bring together skills across a range of technologies to help businesses, individuals and institutions turn ideas into useful digital solutions. Our work is strengthened by verified certifications and award-winning hackathon experience, where we have developed our problem-solving, collaboration and ability to work under pressure. We combine that fresh perspective with clear communication, thoughtful planning and a commitment to quality in every project. As we continue to grow, we aim to build lasting client relationships while learning, creating and delivering work we are proud to stand behind.",
+    "story": "Eridanus Technology is a student-led freelancing agency run by a team of five postgraduate students. We bring together skills across a range of technologies to help businesses, individuals and institutions turn ideas into useful digital solutions. Our work is strengthened by verified certifications and award-winning hackathon experience, where we have developed our problem-solving, collaboration and ability to work under pressure. We combine that fresh perspective with clear communication, thoughtful planning and a commitment to quality in every project. As we continue to grow, we aim to build lasting client relationships while learning, creating and delivering work we are proud to stand behind.",
     "mission": "To transform ideas into impactful digital solutions through creativity, innovation and accessible technology.",
     "vision": "To become a trusted digital technology brand inspiring innovation and empowering the next generation of creators.",
     "founderId": "ganesh-kumar-m"
@@ -80,19 +80,6 @@
       "joined": "",
       "status": "active",
       "order": 4
-    },
-    {
-      "slug": "santhra",
-      "name": "Ms. Santhra S",
-      "designation": "Support Voice",
-      "department": "Support",
-      "bio": "Creates realistic 3D models and product visualizations.",
-      "skills": ["Blender", "Maya", "Substance Painter"],
-      "social": [],
-      "contribution": "Being support voice",
-      "joined": "",
-      "status": "active",
-      "order": 5
     },
     {
       "slug": "karkuzhali-k",

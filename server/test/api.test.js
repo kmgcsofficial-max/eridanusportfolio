@@ -31,28 +31,32 @@ after(async () => {
 });
 
 test('website pages and bundled content remain available', async () => {
-  const [home, content, script, stylesheet, portrait, balamuraliPortrait, deepikaPortrait] = await Promise.all([
+  const [home, content, script, stylesheet, portrait, balamuraliPortrait, deepikaPortrait, jaiSuryaPortrait] = await Promise.all([
     fetch(`${origin}/`),
     fetch(`${origin}/api/content`),
     fetch(`${origin}/app.js`),
     fetch(`${origin}/app.css`),
     fetch(`${origin}/rajavarman.jpeg`),
     fetch(`${origin}/balamurali.png`),
-    fetch(`${origin}/deepika.jpg`)
+    fetch(`${origin}/deepika.jpg`),
+    fetch(`${origin}/jai-surya.jpg`)
   ]);
   assert.equal(home.status, 200);
   assert.equal(content.status, 200);
   assert.equal(portrait.status, 200);
   assert.equal(balamuraliPortrait.status, 200);
   assert.equal(deepikaPortrait.status, 200);
+  assert.equal(jaiSuryaPortrait.status, 200);
   const data = await content.json();
-  assert.equal(data.members.length, 5);
+  assert.equal(data.members.length, 6);
   assert.equal(data.company.phone, '+91 63824 94538');
   assert.match(data.company.story, /five postgraduate students/);
   assert.equal(data.company.mission, 'To transform ideas into impactful digital solutions through creativity, innovation and accessible technology.');
   assert.equal(data.company.vision, 'To become a trusted digital technology brand inspiring innovation and empowering the next generation of creators.');
   assert.equal(data.members.find(member => member.slug === 'rajavarman')?.photo, '/rajavarman.jpeg');
   assert.equal(data.members.find(member => member.slug === 'balamurali')?.photo, '/balamurali.png');
+  assert.equal(data.members.find(member => member.slug === 'jai-surya')?.name, 'Jai Surya');
+  assert.equal(data.members.find(member => member.slug === 'jai-surya')?.department, 'Cloud');
   assert.equal(data.members.find(member => member.slug === 'deepika')?.photo, '/deepika.jpg');
   assert.equal(home.headers.get('cache-control'), 'no-store');
   assert.equal(content.headers.get('cache-control'), 'no-store');

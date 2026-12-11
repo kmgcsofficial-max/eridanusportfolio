@@ -119,7 +119,7 @@ a.card:hover{transform:translateY(-5px);border-color:var(--purple2);box-shadow:0
 .founder-bio{max-width:660px;line-height:1.75}
 .founder-photo{position:relative;min-width:0;aspect-ratio:4/5;background:var(--soft);overflow:hidden;border-radius:22px;box-shadow:0 24px 60px -38px rgba(27,16,46,.42)}
 .founder-photo .avatar.large{width:100%;height:100%;aspect-ratio:auto;border-radius:inherit;object-fit:cover;object-position:center 34%}
-.founder-photo figcaption{position:absolute;left:18px;bottom:18px;padding:9px 15px;border-radius:99px;background:rgba(255,255,255,.92);color:var(--ink);font-size:12px;font-weight:700;letter-spacing:.04em}
+.founder-photo figcaption{position:absolute;left:18px;bottom:18px;padding:9px 15px;border-radius:99px;background:rgba(255,255,255,.92);color:#111;font-size:12px;font-weight:700;letter-spacing:.04em}
 .founder-highlights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,38px);margin-top:34px}
 .founder-highlight{text-align:center}
 .founder-icon{display:grid;place-items:center;width:48px;height:48px;margin:0 auto 12px;border-radius:50%;background:var(--soft);color:var(--ink)}

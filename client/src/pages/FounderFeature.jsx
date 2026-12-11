@@ -15,13 +15,13 @@ export default function FounderFeature({ founder }) {
             <div className="founder-highlights">
               <div className="founder-highlight">
                 <span className="founder-icon"><Icon name="window" size={23} /></span>
-                <h3>Technology with purpose</h3>
-                <p>Turning forward-thinking ideas into practical digital solutions.</p>
+                <h3>Founder and CEO</h3>
+                <p>F• As the Founder of Eridanus Technologies, I focus on building innovative solutions and driving company growth.</p>
               </div>
               <div className="founder-highlight">
                 <span className="founder-icon"><Icon name="link" size={23} /></span>
-                <h3>Built around people</h3>
-                <p>Strong partnerships and thoughtful work that create lasting value.</p>
+                <h3>Managing Director (MD) </h3>
+                <p>Senior executive who leads a company's day-to-day operations.</p>
               </div>
             </div>
             <Arrow to={`/team/${founder.slug}`}>Full founder profile</Arrow>

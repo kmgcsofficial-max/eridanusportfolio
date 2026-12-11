@@ -56,7 +56,7 @@ test('website pages and bundled content remain available', async () => {
   assert.equal(data.members.find(member => member.slug === 'rajavarman')?.photo, '/rajavarman.jpeg');
   assert.equal(data.members.find(member => member.slug === 'balamurali')?.photo, '/balamurali.png');
   assert.equal(data.members.find(member => member.slug === 'jai-surya')?.name, 'Jai Surya');
-  assert.equal(data.members.find(member => member.slug === 'jai-surya')?.department, 'Cloud');
+  assert.equal(data.members.find(member => member.slug === 'jai-surya')?.department, 'Cloud, Media');
   assert.equal(data.members.find(member => member.slug === 'deepika')?.photo, '/deepika.jpg');
   assert.equal(home.headers.get('cache-control'), 'no-store');
   assert.equal(content.headers.get('cache-control'), 'no-store');
